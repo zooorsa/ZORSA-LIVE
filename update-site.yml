@@ -1,0 +1,48 @@
+name: Zorsa Live Auto Update
+
+on:
+  schedule:
+    # Runs twice daily for full page builds (keeps Cloudflare Pages within free build limits)
+    - cron: "0 6,18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch football data & early trends
+        env:
+          FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/fetch_data.py
+
+      - name: Build static site
+        run: python scripts/generate_site.py
+
+      - name: Commit updated data
+        run: |
+          git config user.name "zorsa-live-bot"
+          git config user.email "bot@zorsalive.com"
+          git add data/latest_data.json data/live-scores.json
+          git diff --cached --quiet || (git commit -m "chore: auto-update Zorsa Live data" && git push)
+
+      - name: Notify Telegram
+        if: always()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scripts/notify_telegram.py "Zorsa Live update finished with status: ${{ job.status }}"
