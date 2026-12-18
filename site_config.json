@@ -1,0 +1,62 @@
+{
+  "brand_name": "Zorsa Live",
+  "domain": "https://zorsalive.com",
+  "default_lang": "ar",
+  "adsense_enabled": false,
+  "adsense_client": "ca-pub-XXXXXXXXXXXXXXXX",
+  "contact_email": "contact@zorsalive.com",
+  "leagues": [
+    {
+      "code": "CL",
+      "name_ar": "دوري أبطال أوروبا",
+      "name_en": "UEFA Champions League"
+    },
+    {
+      "code": "PL",
+      "name_ar": "الدوري الإنجليزي الممتاز",
+      "name_en": "Premier League"
+    },
+    {
+      "code": "PD",
+      "name_ar": "الدوري الإسباني",
+      "name_en": "La Liga"
+    },
+    {
+      "code": "SA",
+      "name_ar": "الدوري الإيطالي",
+      "name_en": "Serie A"
+    },
+    {
+      "code": "FL1",
+      "name_ar": "الدوري الفرنسي",
+      "name_en": "Ligue 1"
+    }
+  ],
+  "official_broadcasters": {
+    "CL": {
+      "mena": "beIN Sports (رسمي)",
+      "uk": "TNT Sports",
+      "us": "Paramount+"
+    },
+    "PL": {
+      "mena": "beIN Sports (رسمي)",
+      "uk": "Sky Sports / TNT Sports",
+      "us": "Peacock / NBC"
+    },
+    "PD": {
+      "mena": "beIN Sports (رسمي)",
+      "uk": "Premier Sports",
+      "us": "ESPN+"
+    },
+    "SA": {
+      "mena": "StarzPlay / AD Sports (رسمي)",
+      "uk": "TNT Sports",
+      "us": "Paramount+"
+    },
+    "FL1": {
+      "mena": "beIN Sports (رسمي)",
+      "uk": "Ligue 1 Pass",
+      "us": "beIN Sports"
+    }
+  }
+}

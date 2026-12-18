@@ -1,0 +1,152 @@
+{
+  "updated_at": "2026-12-18T06:00:00Z",
+  "source": "starter_sample",
+  "matches": [
+    {
+      "id": "match-real-madrid-vs-barcelona",
+      "league_code": "PD",
+      "league_ar": "الدوري الإسباني",
+      "league_en": "La Liga",
+      "home_ar": "ريال مدريد",
+      "home_en": "Real Madrid",
+      "away_ar": "برشلونة",
+      "away_en": "Barcelona",
+      "utc_date": "2026-12-18T20:00:00Z",
+      "status": "SCHEDULED",
+      "score_home": null,
+      "score_away": null,
+      "venue_ar": "سانتياغو برنابيو",
+      "venue_en": "Santiago Bernabeu",
+      "h2h_ar": "آخر 5 مواجهات رسمية: 3 انتصارات لريال مدريد، 2 لبرشلونة.",
+      "h2h_en": "Last 5 official meetings: 3 wins Real Madrid, 2 wins Barcelona.",
+      "preview_ar": "قمة الجولة في الدوري الإسباني بين ريال مدريد وبرشلونة. يدخل الفريقان اللقاء بصراع مباشر على صدارة الترتيب، مع ترقب كبير للتشكيل الرسمي قبل المباراة بساعة.",
+      "preview_en": "A headline La Liga clash between Real Madrid and Barcelona with direct impact on the title race. Official lineups are typically released one hour before kickoff."
+    },
+    {
+      "id": "match-arsenal-vs-liverpool",
+      "league_code": "PL",
+      "league_ar": "الدوري الإنجليزي الممتاز",
+      "league_en": "Premier League",
+      "home_ar": "أرسنال",
+      "home_en": "Arsenal",
+      "away_ar": "ليفربول",
+      "away_en": "Liverpool",
+      "utc_date": "2026-12-18T17:30:00Z",
+      "status": "LIVE",
+      "score_home": 1,
+      "score_away": 1,
+      "venue_ar": "ملعب الإمارات",
+      "venue_en": "Emirates Stadium",
+      "h2h_ar": "آخر 5 مواجهات: فوزان لأرسنال، فوز لليفربول، وتعادلان.",
+      "h2h_en": "Last 5 meetings: 2 wins Arsenal, 1 win Liverpool, 2 draws.",
+      "preview_ar": "مواجهة سريعة الإيقاع على ملعب الإمارات. يعتمد أرسنال على الضغط العالي والكرات الثابتة، بينما يراهن ليفربول على التحولات الهجومية السريعة.",
+      "preview_en": "A high-tempo fixture at the Emirates Stadium. Arsenal relies on high pressing and set pieces, while Liverpool looks to exploit quick transitions."
+    },
+    {
+      "id": "match-psg-vs-inter",
+      "league_code": "CL",
+      "league_ar": "دوري أبطال أوروبا",
+      "league_en": "UEFA Champions League",
+      "home_ar": "باريس سان جيرمان",
+      "home_en": "Paris Saint-Germain",
+      "away_ar": "إنتر ميلان",
+      "away_en": "Inter Milan",
+      "utc_date": "2026-12-19T20:00:00Z",
+      "status": "SCHEDULED",
+      "score_home": null,
+      "score_away": null,
+      "venue_ar": "حديقة الأمراء",
+      "venue_en": "Parc des Princes",
+      "h2h_ar": "مواجهة أوروبية نادرة في المسابقات الرسمية بطابع تكتيكي متوازن.",
+      "h2h_en": "A rare official European clash featuring a balanced tactical matchup.",
+      "preview_ar": "اختبار قوي لدفاع إنتر ميلان المنظم أمام سرعة الأطراف في باريس سان جيرمان ضمن منافسات دوري أبطال أوروبا.",
+      "preview_en": "A major test for Inter Milan's organized backline against Paris Saint-Germain's pace out wide in the Champions League."
+    }
+  ],
+  "standings": [
+    {
+      "league_code": "PL",
+      "pos": 1,
+      "team_ar": "ليفربول",
+      "team_en": "Liverpool",
+      "played": 16,
+      "won": 12,
+      "draw": 3,
+      "lost": 1,
+      "pts": 39
+    },
+    {
+      "league_code": "PL",
+      "pos": 2,
+      "team_ar": "أرسنال",
+      "team_en": "Arsenal",
+      "played": 16,
+      "won": 11,
+      "draw": 3,
+      "lost": 2,
+      "pts": 36
+    },
+    {
+      "league_code": "PL",
+      "pos": 3,
+      "team_ar": "مانشستر سيتي",
+      "team_en": "Manchester City",
+      "played": 16,
+      "won": 10,
+      "draw": 4,
+      "lost": 2,
+      "pts": 34
+    },
+    {
+      "league_code": "PD",
+      "pos": 1,
+      "team_ar": "ريال مدريد",
+      "team_en": "Real Madrid",
+      "played": 16,
+      "won": 12,
+      "draw": 2,
+      "lost": 2,
+      "pts": 38
+    },
+    {
+      "league_code": "PD",
+      "pos": 2,
+      "team_ar": "برشلونة",
+      "team_en": "Barcelona",
+      "played": 16,
+      "won": 11,
+      "draw": 3,
+      "lost": 2,
+      "pts": 36
+    },
+    {
+      "league_code": "PD",
+      "pos": 3,
+      "team_ar": "أتلتيكو مدريد",
+      "team_en": "Atletico Madrid",
+      "played": 16,
+      "won": 10,
+      "draw": 4,
+      "lost": 2,
+      "pts": 34
+    }
+  ],
+  "trends": [
+    {
+      "slug": "el-clasico-time-official-channels",
+      "title_ar": "موعد مباراة ريال مدريد وبرشلونة اليوم والقنوات الناقلة الرسمية",
+      "title_en": "Real Madrid vs Barcelona Kickoff Time Today & Official Channels",
+      "summary_ar": "دليل سريع لموعد الكلاسيكو بتوقيت الجزائر والمغرب ومصر والسعودية مع القنوات الرسمية الناقلة وآخر أرقام المواجهات.",
+      "summary_en": "Quick guide to El Clasico kickoff times across major timezones, official broadcast partners, and head-to-head numbers.",
+      "source": "Early Trend Watcher"
+    },
+    {
+      "slug": "premier-league-title-race-update",
+      "title_ar": "صراع صدارة الدوري الإنجليزي: حسابات الجولة الحالية",
+      "title_en": "Premier League Title Race: Current Round Scenarios",
+      "summary_ar": "قراءة رقمية سريعة للفارق بين ليفربول وأرسنال ومانشستر سيتي وتأثير نتيجة القمة على ترتيب الدوري.",
+      "summary_en": "A data snapshot of the points gap between Liverpool, Arsenal, and Manchester City ahead of the round's key fixture.",
+      "source": "Early Trend Watcher"
+    }
+  ]
+}
